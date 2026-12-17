@@ -1,10 +1,10 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Apellido;Nombre;;;
-FN:Nombre Apellido
-ORG:Empresa
-TITLE:Cargo
-TEL;TYPE=CELL:+50200000000
-EMAIL;TYPE=INTERNET:contacto@empresa.com
-URL:https://empresa.com.gt
+N:Díaz;Omar;;;
+FN:Omar Díaz
+ORG:D-Car
+TITLE:Técnico automotriz
+TEL;TYPE=CELL,VOICE:+50230007986
+EMAIL;TYPE=INTERNET:handdamomar@gmail.com
+NOTE:Pasión por tu automóvil. Mecánica general y multimarcas\, con previa cita.
 END:VCARD
